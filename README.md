@@ -1,4 +1,4 @@
-# Oi, eu sou o Pedro Nicollas Bastos 👋
+# Oi, eu sou o Pedro Nicollas Della Torre 👋
 
 Sou desenvolvedor e estudante de Engenharia Eletrônica no CEFET/RJ. Escrevo firmware para ESP32 e desenvolvo ferramentas para visualizar dados de sensores e analisar imagens.
 
